@@ -1,0 +1,9 @@
+﻿.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.idea/
+chatbot-ui/node_modules/
+chatbot-ui/dist/
